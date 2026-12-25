@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="naver-site-verification" content="1e0b083f70508ee36fccd3c87efa41c018211e14" />
+<title>지텔프 공부메모</title>
+<meta name="description" content="지텔프 Level 2 단기 준비를 위한 무료 학습 메모. 실전 팁 10편과 무료 체크리스트를 한곳에 모았습니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://dh7y6cjg24-dotcom.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="지텔프 공부메모">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="지텔프 공부메모">
+<meta property="og:description" content="지텔프 Level 2 단기 준비를 위한 무료 학습 메모. 실전 팁 10편과 무료 체크리스트를 한곳에 모았습니다.">
+<meta property="og:url" content="https://dh7y6cjg24-dotcom.github.io/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="지텔프 공부메모">
+<meta name="twitter:description" content="지텔프 Level 2 단기 준비를 위한 무료 학습 메모. 실전 팁 10편과 무료 체크리스트를 한곳에 모았습니다.">
+<meta name="theme-color" content="#faf8f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111614" media="(prefers-color-scheme: dark)">
+<style>
+  :root {
+    --bg: #faf8f3;
+    --surface: #ffffff;
+    --text: #1d2421;
+    --text-soft: #47524e;
+    --text-muted: #69756f;
+    --line: #e3ddd0;
+    --accent: #17604f;
+    --accent-strong: #0f4639;
+    --on-accent: #ffffff;
+    --accent-soft: #e3f0ea;
+    --shadow: 0 2px 4px rgba(29, 36, 33, 0.04), 0 10px 28px rgba(29, 36, 33, 0.07);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111614;
+      --surface: #19211e;
+      --text: #e8ece8;
+      --text-soft: #b8c3be;
+      --text-muted: #8e9c96;
+      --line: #2b3732;
+      --accent: #83cbb4;
+      --accent-strong: #a5dcc9;
+      --on-accent: #0c1d17;
+      --accent-soft: #1c322b;
+      --shadow: 0 2px 4px rgba(0, 0, 0, 0.3), 0 10px 28px rgba(0, 0, 0, 0.35);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+      "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    word-break: keep-all;
+  }
+  .wrap { width: min(100% - 2.5rem, 640px); margin: 0 auto; }
+  header.site { padding: 1.5rem 0 0; }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    color: var(--text);
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    text-decoration: none;
+  }
+  .brand-mark {
+    display: inline-grid;
+    place-items: center;
+    width: 1.85rem;
+    height: 1.85rem;
+    border-radius: 7px;
+    background: var(--accent);
+    color: var(--on-accent);
+    font-size: 0.9rem;
+    font-weight: 800;
+    line-height: 1;
+  }
+  main { flex: 1; padding: 3.2rem 0 2.5rem; }
+  .eyebrow {
+    margin: 0 0 0.75rem;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(2rem, 1.5rem + 2.4vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1.28;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+  .lead {
+    margin: 1.15rem 0 0;
+    color: var(--text-soft);
+    font-size: 1.05rem;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 1.6rem;
+  }
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.25rem;
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--on-accent);
+    font-size: 0.98rem;
+    font-weight: 700;
+    line-height: 1.3;
+    text-decoration: none;
+  }
+  .button:hover { background: var(--accent-strong); color: var(--on-accent); }
+  .button.ghost {
+    background: var(--surface);
+    border-color: var(--line);
+    color: var(--accent);
+  }
+  .button.ghost:hover { background: var(--accent-soft); border-color: var(--accent); }
+  .button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .facts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin: 2.2rem 0 0;
+    padding: 1.1rem 0 0;
+    border-top: 1px solid var(--line);
+    list-style: none;
+  }
+  .facts li { display: flex; flex-direction: column; gap: 0.1rem; }
+  .facts strong { font-size: 1.15rem; font-weight: 800; line-height: 1.3; }
+  .facts span { font-size: 0.82rem; color: var(--text-muted); }
+  .card {
+    margin-top: 2rem;
+    padding: 1.1rem 1.2rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    font-size: 0.93rem;
+    color: var(--text-soft);
+  }
+  .card p { margin: 0; }
+  footer.site {
+    padding: 1.5rem 0 2.2rem;
+    border-top: 1px solid var(--line);
+    color: var(--text-muted);
+    font-size: 0.82rem;
+    line-height: 1.65;
+  }
+  footer.site p { margin: 0 0 0.4rem; }
+  footer.site p:last-child { margin-bottom: 0; }
+  @media (max-width: 420px) {
+    .facts { grid-template-columns: 1fr; gap: 0.4rem; }
+    .facts li { flex-direction: row; align-items: baseline; gap: 0.5rem; }
+  }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <span class="brand"><span class="brand-mark" aria-hidden="true">지</span><span>지텔프 공부메모</span></span>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="eyebrow">G-TELP LEVEL 2 · 학습 메모</p>
+    <h1>지텔프 공부메모</h1>
+    <p class="lead">지텔프 Level 2를 짧은 기간에 준비하는 분을 위한 무료 학습 메모입니다. 문법·청해·독해에서 반복해서 나오는 패턴과 시험 전날 점검만 담았습니다.</p>
+    <div class="actions">
+      <a class="button" href="https://dh7y6cjg24-dotcom.github.io/gtelp-note/">지텔프 공부메모 바로가기</a>
+      <a class="button ghost" href="https://dh7y6cjg24-dotcom.github.io/gtelp-note/#checklist">무료 체크리스트 보기</a>
+    </div>
+    <ul class="facts">
+      <li><strong>10편</strong><span>실전 팁</span></li>
+      <li><strong>32·43·65</strong><span>목표 점수</span></li>
+      <li><strong>1장</strong><span>무료 체크리스트</span></li>
+    </ul>
+    <div class="card">
+      <p>본문 사이트에서는 목표 점수별 가이드, 실전 팁 10편, 저장해서 보는 무료 체크리스트 1장을 볼 수 있습니다.</p>
+    </div>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>지텔프 공부메모는 개인이 공부하며 정리한 무료 학습 참고 자료입니다. 합격이나 특정 점수를 보장하지 않으며, 예문과 지문은 학습용으로 직접 작성한 가상의 자료입니다.</p>
+    <p>© 2026 지텔프 공부메모</p>
+  </div>
+</footer>
+</body>
+</html>
